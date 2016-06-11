@@ -9,7 +9,7 @@
 ## 目录
 
 * [第一章 入门](http://www.cnblogs.com/dotNETCoreSG/p/aspnetcore-1-getting_started.html)
-* [第二章 指南]
+* 第二章 指南
     * 1 [用 Visual Studio Code 在 macOS 上创建首个 ASP.NET Core 应用程序](http://www.cnblogs.com/dotNETCoreSG/p/aspnetcore-2_1-your_first_mac_aspnet.html)
     * 2 [用 Visual Studio 和 ASP.NET Core MVC 创建首个 Web API](http://www.cnblogs.com/dotNETCoreSG/p/aspnetcore-2_2-first-web-api.html)
     * 3 [用 Visual Studio 发布一个 Azure 云 Web 应用程序](http://www.cnblogs.com/dotNETCoreSG/p/aspnetcore-2_3-publish-to-azure-webapp-using-vs.html)
@@ -27,9 +27,9 @@
         * 5 在 Nano Server 上运行 ASP.NET Core
         * 6 ASP.NET Core 与 Azure Service Fabric 
         * 7 为原生移动应用创建后台服务（推迟翻译）
-* [第三章 概念]
-        * 1 ASP.NET Core 简介
-        * 2 在服务器上选择安装合适的 .NET
+* 第三章 概念
+    * 1 ASP.NET Core 简介
+    * 2 在服务器上选择安装合适的 .NET
 * [第四章 原理]
 * [第五章 MVC]
 * [第六章 测试]
