@@ -8,8 +8,8 @@
 
 ## 目录
 
-**[第一章 入门](http://www.cnblogs.com/dotNETCoreSG/p/aspnetcore-1-getting_started.html)**
-**第二章 指南**
+* [第一章 入门](http://www.cnblogs.com/dotNETCoreSG/p/aspnetcore-1-getting_started.html)
+* [第二章 指南]
 &nbsp;&nbsp;&nbsp;&nbsp;1 [用 Visual Studio Code 在 macOS 上创建首个 ASP.NET Core 应用程序](http://www.cnblogs.com/dotNETCoreSG/p/aspnetcore-2_1-your_first_mac_aspnet.html)
 &nbsp;&nbsp;&nbsp;&nbsp;2 [用 Visual Studio 和 ASP.NET Core MVC 创建首个 Web API](http://www.cnblogs.com/dotNETCoreSG/p/aspnetcore-2_2-first-web-api.html)
 &nbsp;&nbsp;&nbsp;&nbsp;3 [用 Visual Studio 发布一个 Azure 云 Web 应用程序](http://www.cnblogs.com/dotNETCoreSG/p/aspnetcore-2_3-publish-to-azure-webapp-using-vs.html)
