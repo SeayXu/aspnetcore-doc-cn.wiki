@@ -10,38 +10,38 @@
 
 * [第一章 入门](http://www.cnblogs.com/dotNETCoreSG/p/aspnetcore-1-getting_started.html)
 * [第二章 指南]
-&nbsp;&nbsp;&nbsp;&nbsp;1 [用 Visual Studio Code 在 macOS 上创建首个 ASP.NET Core 应用程序](http://www.cnblogs.com/dotNETCoreSG/p/aspnetcore-2_1-your_first_mac_aspnet.html)
-&nbsp;&nbsp;&nbsp;&nbsp;2 [用 Visual Studio 和 ASP.NET Core MVC 创建首个 Web API](http://www.cnblogs.com/dotNETCoreSG/p/aspnetcore-2_2-first-web-api.html)
-&nbsp;&nbsp;&nbsp;&nbsp;3 [用 Visual Studio 发布一个 Azure 云 Web 应用程序](http://www.cnblogs.com/dotNETCoreSG/p/aspnetcore-2_3-publish-to-azure-webapp-using-vs.html)
-&nbsp;&nbsp;&nbsp;&nbsp;4 用 Visual Studio 创建 ASP.NET Core MVC 应用程序
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.1 ASP.NET Core MVC 与 Visual Studio 入门
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.2 添加 Controller
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.3 添加 View
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.4 添加 Model
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.5 使用 SQL Server LocalDB
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.6 控制器方法与视图
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.7 增加搜索功能
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.8 添加新字段
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.9 为模型添加验证
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4.10 检查自动生成的 Detail 方法和 Delete 方法
-&nbsp;&nbsp;&nbsp;&nbsp;5 在 Nano Server 上运行 ASP.NET Core
-&nbsp;&nbsp;&nbsp;&nbsp;6 ASP.NET Core 与 Azure Service Fabric 
-&nbsp;&nbsp;&nbsp;&nbsp;7 为原生移动应用创建后台服务（推迟翻译）
-**第三章 概念**
-&nbsp;&nbsp;&nbsp;&nbsp;1 ASP.NET Core 简介
-&nbsp;&nbsp;&nbsp;&nbsp;2 在服务器上选择安装合适的 .NET
-**第四章 原理**
-**第五章 MVC**
-**第六章 测试**
-**第七章 数据操作**
-**第八章 Client-Side 开发**
-**第九章 Mobile**
-**第十章 发布与部署**
-**第十一章 托管**
-**第十二章 安全**
-**第十三章 性能**
-**第十四章 迁移**
-**第十五章 贡献**
+    * 1 [用 Visual Studio Code 在 macOS 上创建首个 ASP.NET Core 应用程序](http://www.cnblogs.com/dotNETCoreSG/p/aspnetcore-2_1-your_first_mac_aspnet.html)
+    * 2 [用 Visual Studio 和 ASP.NET Core MVC 创建首个 Web API](http://www.cnblogs.com/dotNETCoreSG/p/aspnetcore-2_2-first-web-api.html)
+    * 3 [用 Visual Studio 发布一个 Azure 云 Web 应用程序](http://www.cnblogs.com/dotNETCoreSG/p/aspnetcore-2_3-publish-to-azure-webapp-using-vs.html)
+    * 4 用 Visual Studio 创建 ASP.NET Core MVC 应用程序
+        * 4.1 ASP.NET Core MVC 与 Visual Studio 入门
+        * 4.2 添加 Controller
+        * 4.3 添加 View
+        * 4.4 添加 Model
+        * 4.5 使用 SQL Server LocalDB
+        * 4.6 控制器方法与视图
+        * 4.7 增加搜索功能
+        * 4.8 添加新字段
+        * 4.9 为模型添加验证
+        * 4.10 检查自动生成的 Detail 方法和 Delete 方法
+        * 5 在 Nano Server 上运行 ASP.NET Core
+        * 6 ASP.NET Core 与 Azure Service Fabric 
+        * 7 为原生移动应用创建后台服务（推迟翻译）
+* [第三章 概念]
+        * 1 ASP.NET Core 简介
+        * 2 在服务器上选择安装合适的 .NET
+* [第四章 原理]
+* [第五章 MVC]
+* [第六章 测试]
+* [第七章 数据操作]
+* [第八章 Client-Side 开发]
+* [第九章 Mobile]
+* [第十章 发布与部署]
+* [第十一章 托管]
+* [第十二章 安全]
+* [第十三章 性能]
+* [第十四章 迁移]
+* [第十五章 贡献]
 
 
 ## 关于我们
