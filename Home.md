@@ -1,12 +1,12 @@
+# ASP.NET Core 中文文档
 
-
-# 翻译计划
+## 翻译计划
 
 五月中旬 .NET Core RC2 如期发布，我们遂决定翻译 ASP.NET Core 文档。我们在[　何镇汐](http://home.cnblogs.com/u/xiadao521)先生、[　悲梦](http://home.cnblogs.com/u/beimeng)先生、[　张仁建](http://home.cnblogs.com/u/stoneniqiu/)先生和　雷欧纳德先生的群中发布了翻译计划招募信息，并召集到一群小伙伴。我们从六月开始翻译文档，目前已完成前两章，并将按计划以连载的方式逐篇公布。当翻译计划完成后，所有文档将整合到一个在线阅读站点上，同时提供 epub 和 pdf 版本。
 
 **官方 Core 文档还在更新，我们也将持续更新翻译。**
 
-# 目录
+## 目录
 
 **[第一章 入门](http://www.cnblogs.com/dotNETCoreSG/p/aspnetcore-1-getting_started.html)**
 **第二章 指南**
@@ -44,7 +44,7 @@
 **第十五章 贡献**
 
 
-# 关于我们
+## 关于我们
 
 我们是一群自发愿意为 dotNET 社区做出贡献的人，并以翻译 ASP.NET Core 文档作为契机而相互结识、走到一起。如果你想在博客园了解我们的动态，请移步 http://home.cnblogs.com/u/dotNETCoreSG/ 。
 
