@@ -68,7 +68,7 @@
 1. 还是在项目位置打开命令行窗口。 `D:\Docs\aspnetcore-doc-cn>`
 2. 执行 `git remote -v` ，查看一下远程仓库，非必须。
 3. 去上游项目页面，获取git地址，注意这次不是自己的，是总项目了。其实就是这个：`https://github.com/dotnetcore/aspnetcore-doc-cn.git`
-4. 执行 `git remote add dotnetcore https://github.com/dotnetcore/aspnetcore-doc-cn.git` ，这条指令把上游仓库加进来，并起个名字叫dotnetcore ，这个名字你可以自己选。
+4. 执行 `git remote add dotnetcore https://github.com/dotnetcore/aspnetcore-doc-cn.git` ，这条指令把上游仓库加进来，并起个名字叫dotnetcore ，这个名字你可以自己选。**如果之前已经加过了，就不必重复了**。
 5. 执行 `git checkout dev`，确保在dev分支下继续其他操作。目前执行情况如图：
 ![](https://img.alicdn.com/imgextra/i4/154567857/TB2mAEsqpXXXXc8XXXXXXXXXXXX_!!154567857.png)
 
@@ -83,5 +83,55 @@ _接下来要准备同步了啊。_
 
 # 4.新建分支，开始翻译
 
-为每篇翻译工作新建一个分支，有利于后续的工作。
+为每篇翻译工作新建一个分支，有利于后续的工作。方法很简单，我们举个例子操作一遍就可以了。
+比如现在我准备翻译 `aspnet/mvc/index.rst` 这一篇文档：
+![](https://img.alicdn.com/imgextra/i4/154567857/TB2paQAqpXXXXccXXXXXXXXXXXX_!!154567857.png)
+在开工之前，我应该：
+1. 按照上面介绍的方法，同步一下仓库。
+2. **确保当前分支是dev** （可以在VS Code中瞄一下左下角），这一点其实挺重要，因为所有新分支都从dev创建的话，可以极大的避免分支之间的干扰，有利于后续的提交工作。
+3. 给新分支起个名字，我的已经想好了，叫 trans-mvc-index ，你可以根据自己的喜好起名字，只要自己能明白谁是谁就行了。
+4. 可以从命令行执行`git branch trans-mvc-index`创建这个分支，不过VS Code操作也很方便，直接按下Ctrl + P，输入命令回车就行了：
+![](https://img.alicdn.com/imgextra/i1/154567857/TB2QeoAqpXXXXcXXXXXXXXXXXXX_!!154567857.png)
 
+5.分支创建成功了，点击左下角的分支名，可以方便地在各个分支之间切换：
+![](https://img.alicdn.com/imgextra/i1/154567857/TB24UgyqpXXXXcHXXXXXXXXXXXX_!!154567857.png)
+
+6.发布分支。是发布到自己的github仓库里，其实不用急着发布，不过为了保持本文的啰嗦风格，我们现在发布一下：
+![](https://img.alicdn.com/imgextra/i1/154567857/TB2qRc1qpXXXXXYXXXXXXXXXXXX_!!154567857.png)
+
+看上图左下角，分支名旁边的云朵按钮，点一下就发布了，不过请注意，点了之后要你选择发布到哪个远程仓库，**是要发布到自己的仓库里，你可别选错了**。
+
+7.去你的github页面上，看看新发布的分支：
+![](https://img.alicdn.com/imgextra/i3/154567857/TB2FrAgqpXXXXagXpXXXXXXXXXX_!!154567857.png)
+![](https://img.alicdn.com/imgextra/i1/154567857/TB2JmsEqpXXXXbZXXXXXXXXXXXX_!!154567857.png)
+
+8.终于可以开始干正事了吗？
+
+打开我们要翻译的 mvc/index.rst  文档，禅精竭虑，几经修改，终于翻译出来了。在文件保存之后，可以看到左下角分支名字上出现了星号，左边git按钮出现了数字红标签，点进去看到当前已修改的文件列表，在上面的输入框里随便写一下本次修改的简介，按一下上面的 √ 就保存提交了：
+![](https://img.alicdn.com/imgextra/i1/154567857/TB2cIAQqpXXXXa6XXXXXXXXXXXX_!!154567857.png)
+
+现在只是保存在了本地仓库里，继续观察左下角，会看到数字1，代表有一条可以推送到远程仓库里，点一下它自己就给你推送了：
+![](https://img.alicdn.com/imgextra/i4/154567857/TB2N4cJqpXXXXbXXXXXXXXXXXXX_!!154567857.png)
+
+再去刷新一下你的github，在对应的分支下，你可以看到刚才提交的修改：
+![](https://img.alicdn.com/imgextra/i3/154567857/TB2cS34qpXXXXXwXXXXXXXXXXXX_!!154567857.png)
+
+# 5.翻译完成，提交PR
+
+大家时间都有限，一篇文档的翻译可能会分很多次进行，每完成一段，都可以根据需要保存提交一下，也可以随时推送到自己的github，这个不必拘束，反正最终都要保存和推送的。
+
+当我觉得这篇已经差不多了，我就可以提交PR到上游项目里，给大家审阅，修订，最终合并到上游项目。
+
+具体方法也很简单，先把本地的修改都保存提交，然后把还没推送的都推送到自己的远程仓库上。然后去github上，进入分支管理页面：
+![](https://img.alicdn.com/imgextra/i4/154567857/TB2JxEqqpXXXXXDXpXXXXXXXXXX_!!154567857.png)
+
+在需要提交的分支右边，直接提交PR的按钮，进入下一步：
+![](https://img.alicdn.com/imgextra/i2/154567857/TB2kHsbqpXXXXbAXpXXXXXXXXXX_!!154567857.png)
+
+简单填写一下信息，就可以提交了，完成之后：
+![](https://img.alicdn.com/imgextra/i2/154567857/TB2gAsEqpXXXXceXXXXXXXXXXXX_!!154567857.png)
+
+这样大家就可以帮我评审这篇翻译，发现问题可以在评论里提出来。
+然后我根据建议**还在这个分支下**进行修改 -> 保存 -> 提交 -> 推送，然后刚才提交的这个PR，会自动把最新提交的内容包括进去。
+也就是说，不必再提交新的PR。直到最终定稿，合并PR。
+![](https://img.alicdn.com/imgextra/i2/154567857/TB2o1n7qpXXXXceXpXXXXXXXXXX_!!154567857.png)
