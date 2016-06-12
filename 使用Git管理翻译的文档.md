@@ -84,12 +84,19 @@ _行文随意，语言粗糙，内容简单，以图为主，非常啰嗦。_
 ![](https://img.alicdn.com/imgextra/i4/154567857/TB2mAEsqpXXXXc8XXXXXXXXXXXX_!!154567857.png)
 
 _接下来要准备同步了啊。_
-6. 执行 `git fetch dotnetcore` ，还记得刚才加的叫 dotnetcore 的总项目地址不。现在就是要拉取它的最新内容。
+
+6. 执行 `git fetch dotnetcore` ，还记得刚才加的叫 dotnetcore 的总项目地址不？现在就是要拉取它的最新内容。
 ![](https://img.alicdn.com/imgextra/i3/154567857/TB29q70qpXXXXXIXXXXXXXXXXXX_!!154567857.png)
+
 7. 已经拉取成功了，但是还没合并到我们本地的分支里，所以在当前dev分支下，执行 `git merge dotnetcore/dev` ，就会把刚才拉取的仓库的dev分支合并到我们本地的dev分支上了。
+
 8. 此时你可以观察VS Code左下角，dev旁边的数字，这些数字代表了dev分支发生了更改。因为我们刚才合并新内容了啊！
+
 ![](https://img.alicdn.com/imgextra/i3/154567857/TB2HNoKqpXXXXbaXXXXXXXXXXXX_!!154567857.png)
-9. 最后，要把本地最新的内容，推送回github上我们自己复刻的仓库里，执行 `git push`就可以了，其实你可以点击VS Code左下角的数字，它也会给你推送的。推送完成，左下角的数字变回0了：
+
+9. 最后，要把本地最新的内容，推送回github上我们自己复刻的仓库里，执行 `git push`就可以了，其实你可以点击VS Code左下角的数字，它也会给你推送的。
+推送完成，左下角的数字变回 0 了：
+
 ![](https://img.alicdn.com/imgextra/i2/154567857/TB2u8MDqpXXXXbJXXXXXXXXXXXX_!!154567857.png)
 
 # 4.新建分支，开始翻译
@@ -98,9 +105,13 @@ _接下来要准备同步了啊。_
 比如现在我准备翻译 `aspnet/mvc/index.rst` 这一篇文档：
 ![](https://img.alicdn.com/imgextra/i4/154567857/TB2paQAqpXXXXccXXXXXXXXXXXX_!!154567857.png)
 在开工之前，我应该：
+
 1. 按照上面介绍的方法，同步一下仓库。
+
 2. **确保当前分支是dev** （可以在VS Code中瞄一下左下角），这一点其实挺重要，因为所有新分支都从dev创建的话，可以极大的避免分支之间的干扰，有利于后续的提交工作。
+
 3. 给新分支起个名字，我的已经想好了，叫 trans-mvc-index ，你可以根据自己的喜好起名字，只要自己能明白谁是谁就行了。
+
 4. 可以从命令行执行`git branch trans-mvc-index`创建这个分支，不过VS Code操作也很方便，直接按下Ctrl + P，输入命令回车就行了：
 ![](https://img.alicdn.com/imgextra/i1/154567857/TB2QeoAqpXXXXcXXXXXXXXXXXXX_!!154567857.png)
 
